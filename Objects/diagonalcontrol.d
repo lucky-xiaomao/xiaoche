@@ -1,0 +1,13 @@
+.\objects\diagonalcontrol.o: System\DiagonalControl.c
+.\objects\diagonalcontrol.o: System\DiagonalControl.h
+.\objects\diagonalcontrol.o: D:\Keil5\Core\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\diagonalcontrol.o: System\StraightControl.h
+.\objects\diagonalcontrol.o: System\SpeedControl.h
+.\objects\diagonalcontrol.o: System\TurnControl.h
+.\objects\diagonalcontrol.o: System\ArcControl.h
+.\objects\diagonalcontrol.o: System\LineTracking.h
+.\objects\diagonalcontrol.o: System\CourseGeometry.h
+.\objects\diagonalcontrol.o: .\Hardware\VehicleConfig.h
+.\objects\diagonalcontrol.o: System\Timebase.h
+.\objects\diagonalcontrol.o: .\Hardware\Gray.h
+.\objects\diagonalcontrol.o: D:\Keil5\Core\ARM\ARMCC\Bin\..\include\string.h

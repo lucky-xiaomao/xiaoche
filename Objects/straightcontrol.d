@@ -1,0 +1,13 @@
+.\objects\straightcontrol.o: System\StraightControl.c
+.\objects\straightcontrol.o: System\StraightControl.h
+.\objects\straightcontrol.o: D:\Keil5\Core\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\straightcontrol.o: System\SpeedControl.h
+.\objects\straightcontrol.o: .\Hardware\VehicleConfig.h
+.\objects\straightcontrol.o: System\CourseGeometry.h
+.\objects\straightcontrol.o: System\WheelMetrics.h
+.\objects\straightcontrol.o: .\Hardware\Encoder.h
+.\objects\straightcontrol.o: System\Timebase.h
+.\objects\straightcontrol.o: .\Hardware\JY60.h
+.\objects\straightcontrol.o: .\Hardware\JY60_Parser.h
+.\objects\straightcontrol.o: .\Hardware\Gray.h
+.\objects\straightcontrol.o: D:\Keil5\Core\ARM\ARMCC\Bin\..\include\string.h

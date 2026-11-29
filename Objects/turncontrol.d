@@ -1,0 +1,12 @@
+.\objects\turncontrol.o: System\TurnControl.c
+.\objects\turncontrol.o: System\TurnControl.h
+.\objects\turncontrol.o: D:\Keil5\Core\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\turncontrol.o: System\SpeedControl.h
+.\objects\turncontrol.o: System\CourseGeometry.h
+.\objects\turncontrol.o: .\Hardware\VehicleConfig.h
+.\objects\turncontrol.o: System\WheelMetrics.h
+.\objects\turncontrol.o: .\Hardware\Encoder.h
+.\objects\turncontrol.o: System\Timebase.h
+.\objects\turncontrol.o: .\Hardware\JY60.h
+.\objects\turncontrol.o: .\Hardware\JY60_Parser.h
+.\objects\turncontrol.o: D:\Keil5\Core\ARM\ARMCC\Bin\..\include\string.h

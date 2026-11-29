@@ -1,0 +1,13 @@
+.\objects\arccontrol.o: System\ArcControl.c
+.\objects\arccontrol.o: System\ArcControl.h
+.\objects\arccontrol.o: D:\Keil5\Core\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\arccontrol.o: System\SpeedControl.h
+.\objects\arccontrol.o: System\LineTracking.h
+.\objects\arccontrol.o: .\Hardware\VehicleConfig.h
+.\objects\arccontrol.o: System\WheelMetrics.h
+.\objects\arccontrol.o: .\Hardware\Encoder.h
+.\objects\arccontrol.o: .\Hardware\Gray.h
+.\objects\arccontrol.o: System\Timebase.h
+.\objects\arccontrol.o: .\Hardware\JY60.h
+.\objects\arccontrol.o: .\Hardware\JY60_Parser.h
+.\objects\arccontrol.o: D:\Keil5\Core\ARM\ARMCC\Bin\..\include\string.h
